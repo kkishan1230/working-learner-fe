@@ -13,11 +13,11 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Working Learner | CyberSec & Tech",
-  description: "Empowering professionals in cybersecurity, tech jobs, and courses.",
+  title: "Working Learner | Education Intelligence for Professionals",
+  description: "A trusted education intelligence blog for working professionals — helping them choose the right courses and university programs.",
   openGraph: {
-    title: "Working Learner | CyberSec & Tech",
-    description: "Empowering professionals in cybersecurity, tech jobs, and courses.",
+    title: "Working Learner | Education Intelligence for Professionals",
+    description: "A trusted education intelligence blog for working professionals.",
     url: "https://working-learner.com",
     siteName: "Working Learner",
     locale: "en_US",
@@ -25,8 +25,8 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Working Learner | CyberSec & Tech",
-    description: "Empowering professionals in cybersecurity, tech jobs, and courses.",
+    title: "Working Learner | Education Intelligence for Professionals",
+    description: "A trusted education intelligence blog for working professionals.",
   },
 };
 
@@ -36,9 +36,9 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="en" className="dark">
+    <html lang="en">
       <body
-        className={`${geistMono.variable} font-mono antialiased bg-background text-foreground selection:bg-primary/30 selection:text-primary min-h-screen`}
+        className={`${geistSans.variable} ${geistMono.variable} font-sans antialiased bg-background text-foreground selection:bg-primary/20 selection:text-primary-foreground min-h-screen`}
       >
         {children}
       </body>
